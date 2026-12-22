@@ -46,7 +46,7 @@ services:
     security_opt: ["no-new-privileges:true"]
 
   ollama:
-    image: ollama/ollama:0.40.13@sha256:b2f0122c476bc9fe7ce679d8bb4bd555351e25e2554eefb156f61cb0a89cf429
+    image: ollama/ollama:0.40.25@sha256:d77166071334b4e4f1047054cbf9492e444b2d34dcd4b4dea571ef3aeeed896d
     profiles: ["local-llm"]
     volumes:
       - ollama:/root/.ollama
